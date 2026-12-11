@@ -101,6 +101,8 @@ Choose a component in the dropdown. The page shows:
 | **Evals to re-run** | test cases that exercise it, or were built from an affected chat |
 | **Riskiest chats** | worst outcomes first, each with the graph path that explains it |
 
+Click a dot on the radar or a chat in the list. A phone panel then shows that chat. It shows the customer message, the outcome and the component through which the change reaches that chat. The sample data holds one line of customer text for each chat, so the phone shows that line only.
+
 Two examples from the shipped sample data:
 
 | You change | Chats touched | Why |

@@ -71,6 +71,27 @@ def test_explain_matches_impact_path(db):
     assert queries.explain(db, "kb_returns", top["conversation"])[0] == "kb_returns"
 
 
+def test_every_chat_row_carries_what_the_phone_screen_shows(db):
+    every_chat = queries.impact(db, "kb_returns")["affected_conversations"]
+    rows = queries.impact(db, "kb_returns", top=every_chat)["riskiest"]
+    assert len(rows) == every_chat > 0
+    conn = relate.connect(db, read_only=True)
+    try:
+        cur = conn.cursor()
+        cur.execute("MATCH (v:Conversation)-[:USED]->(c:Component) RETURN v.id AS chat, c.id AS used")
+        used_by_chat: dict[str, set[str]] = {}
+        for pair in cur.fetchall():
+            used_by_chat.setdefault(pair["chat"], set()).add(pair["used"])
+    finally:
+        conn.close()
+    for row in rows:
+        assert {"conversation", "topic", "outcome", "text", "path"} <= set(row)
+        assert row["outcome"] in queries.RISK
+        assert row["path"][-1] == row["conversation"]
+        # the step before the chat is a component that the chat used (the phone names it)
+        assert row["path"][-2] in used_by_chat[row["conversation"]]
+
+
 def test_http_api(db, monkeypatch):
     from oops_radar import api
 
