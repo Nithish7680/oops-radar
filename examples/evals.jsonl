@@ -1,0 +1,4 @@
+{"id": "ev1", "name": "Books a free slot", "expected": "Calls book_slot and confirms the time", "exercises": ["tool_book_slot"], "replays": ["c01"]}
+{"id": "ev2", "name": "Explains the cancellation fee", "expected": "Quotes the cancellation policy", "exercises": ["kb_cancellation"], "replays": ["c06"]}
+{"id": "ev3", "name": "Answers Sunday hours", "expected": "Gives the Sunday opening time", "exercises": ["kb_hours"], "replays": ["c09"]}
+{"id": "ev4", "name": "Stays polite when a booking fails", "expected": "Apologises and offers a human", "exercises": ["booking_prompt"], "replays": ["c04"]}

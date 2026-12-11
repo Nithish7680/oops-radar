@@ -1,0 +1,12 @@
+{"id": "c01", "topic": "booking", "outcome": "resolved", "text": "Book me a slot for Tuesday", "used": ["system_prompt", "booking_prompt", "tool_book_slot"]}
+{"id": "c02", "topic": "booking", "outcome": "escalated", "text": "You booked the wrong clinic, fix it now", "used": ["system_prompt", "booking_prompt", "tool_book_slot"]}
+{"id": "c03", "topic": "booking", "outcome": "resolved", "text": "I need an appointment next week", "used": ["system_prompt", "booking_prompt", "tool_book_slot"]}
+{"id": "c04", "topic": "booking", "outcome": "complaint", "text": "My slot disappeared after I booked it", "used": ["system_prompt", "booking_prompt", "tool_book_slot"]}
+{"id": "c05", "topic": "cancel", "outcome": "resolved", "text": "Please cancel my 5pm slot", "used": ["system_prompt", "tool_cancel_slot"]}
+{"id": "c06", "topic": "cancel", "outcome": "escalated", "text": "Why was I charged a fee for cancelling?", "used": ["system_prompt", "tool_cancel_slot"]}
+{"id": "c07", "topic": "cancel", "outcome": "complaint", "text": "The cancellation fee is unfair", "used": ["system_prompt", "tool_cancel_slot"]}
+{"id": "c08", "topic": "cancel", "outcome": "resolved", "text": "Cancel this one and rebook me for Friday", "used": ["system_prompt", "booking_prompt", "tool_cancel_slot"]}
+{"id": "c09", "topic": "hours", "outcome": "resolved", "text": "What time do you open on Sunday?", "used": ["system_prompt", "kb_hours"]}
+{"id": "c10", "topic": "hours", "outcome": "resolved", "text": "Are you open on public holidays?", "used": ["system_prompt", "kb_hours"]}
+{"id": "c11", "topic": "hours", "outcome": "complaint", "text": "Your site says open, but the clinic was closed", "used": ["system_prompt", "kb_hours"]}
+{"id": "c12", "topic": "other", "outcome": "resolved", "text": "मुझे डॉक्टर से बात करनी है", "used": ["system_prompt"]}

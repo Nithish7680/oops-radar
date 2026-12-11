@@ -1,0 +1,17 @@
+{
+  "components": [
+    {"id": "system_prompt", "kind": "prompt", "name": "System prompt"},
+    {"id": "tone_prompt", "kind": "prompt", "name": "Tone and language rules"},
+    {"id": "booking_prompt", "kind": "prompt", "name": "Booking flow prompt"},
+    {"id": "tool_book_slot", "kind": "tool", "name": "book_slot tool"},
+    {"id": "tool_cancel_slot", "kind": "tool", "name": "cancel_slot tool"},
+    {"id": "kb_cancellation", "kind": "kb_doc", "name": "Cancellation policy"},
+    {"id": "kb_hours", "kind": "kb_doc", "name": "Opening hours"}
+  ],
+  "depends_on": [
+    ["system_prompt", "tone_prompt"],
+    ["booking_prompt", "tool_book_slot"],
+    ["tool_book_slot", "kb_hours"],
+    ["tool_cancel_slot", "kb_cancellation"]
+  ]
+}

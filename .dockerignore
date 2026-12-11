@@ -1,0 +1,16 @@
+# Deny everything, then allow only what a build stage needs.
+# This keeps .venv, .env, .git and caches out of the build context.
+*
+
+!LICENSE
+!requirements.txt
+!requirements-dev.txt
+!oops_radar/
+!static/
+!data/oops_radar.rl
+!examples/
+!tests/
+
+# Must stay below the allow rules above.
+**/__pycache__/
+**/*.pyc
