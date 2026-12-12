@@ -6,7 +6,7 @@ Oops Radar is a small tool for people who run AI agents in production. Pick the 
 
 Built for the **Relate by Neo4j Hackathon** (theme: *Context, connected*). Everything runs on one embedded Relate file. No server, no sign-up, no API key.
 
-<!-- Add after recording: [Watch the 90-second demo](LINK) · [Live demo](LINK) -->
+[Watch the 85-second demo](https://youtu.be/kIs__T7umZc)
 
 ---
 
@@ -312,7 +312,7 @@ Synthetic. A made-up online shop with 11 components, 150 chats and 16 eval cases
 ## Tools and AI use
 
 - **Relate** (`relate-db`), **FastAPI**, **uvicorn**, **pytest**, and the Bricolage Grotesque font (SIL Open Font License, bundled in `static/fonts/`).
-- **AI assistance:** <!-- EDIT: say exactly what you did and what AI did. Example: "I designed the idea and the graph model. Claude helped write a first draft of the code, which I read, ran and changed." -->
+- **AI assistance:** I had the idea and chose the graph model. I built the code with Claude Code. It wrote and revised the code at my direction, and it ran the tests and the app. The demo voiceover is an AI voice made with ElevenLabs.
 
 ## Limits and next steps
 
@@ -329,10 +329,10 @@ Synthetic. A made-up online shop with 11 components, 150 chats and 16 eval cases
 - [x] Persistent store you can inspect: `data/oops_radar.rl`
 - [x] Setup and run steps above, no API key needed
 - [x] Tests: `python -m pytest -q`
-- [ ] Demo video (1–2 min): <!-- link -->
+- [x] Demo video (1–2 min): https://youtu.be/kIs__T7umZc
 
 ## Author
 
-<!-- Your name, and a link to LinkedIn or GitHub -->
+Built by [Nithish7680](https://github.com/Nithish7680).
 
 Released under the MIT License.
